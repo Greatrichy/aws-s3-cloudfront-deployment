@@ -40,5 +40,3 @@ Hosting directly on S3 provides a functional, low-cost endpoint, but it lacks SS
 **Version:** 1.0 - Production Ready
 
 ---
-
-**YOU'RE 95% DONE! Just add your photos and deploy! 🚀**
